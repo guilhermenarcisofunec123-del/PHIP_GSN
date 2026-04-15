@@ -1,6 +1,6 @@
 <?php
     $owner = "Guilherme Narciso";
-    $contributor = null
+    $contributor = "Arthur Farias Melo"
 ?>
 
 <h1>Pull Request em Dupla</h1>
